@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-11",
+ "signals": [
+  {
+   "id": "s1",
+   "time": "09:40",
+   "symbol": "TX",
+   "period": 15,
+   "kind": "technique",
+   "name": "區間來回",
+   "side": "long",
+   "price": 26425,
+   "refStop": 26400,
+   "refStopNote": "區間外 20 點",
+   "text": "台指 15 分｜區間 26,420 到 26,560,觸及下緣",
+   "lesson": {
+    "course": "daytrade",
+    "unit": "3-4",
+    "label": "當沖篇 3-4"
+   }
+  },
+  {
+   "id": "s2",
+   "time": "10:50",
+   "symbol": "2330",
+   "period": 5,
+   "kind": "technique",
+   "name": "出量攻擊",
+   "side": "long",
+   "price": 1455,
+   "refStop": 1440,
+   "refStopNote": "出量 K 低點",
+   "text": "台積電期 5 分｜量能放大 2.4 倍並突破",
+   "lesson": {
+    "course": "daytrade",
+    "unit": "3-6",
+    "label": "當沖篇 3-6"
+   }
+  },
+  {
+   "id": "s3",
+   "time": "10:55",
+   "symbol": "TX",
+   "period": 5,
+   "kind": "pattern",
+   "name": "撐竿跳",
+   "side": "long",
+   "price": 26604,
+   "refStop": 26470,
+   "refStopNote": "型態低點",
+   "text": "台指 5 分｜突破盤整區上緣 26,560,量增 2.6 倍",
+   "lesson": {
+    "course": "futures",
+    "unit": "6-3",
+    "label": "期貨篇 6-3"
+   }
+  },
+  {
+   "id": "s4",
+   "time": "11:25",
+   "symbol": "TX",
+   "period": 5,
+   "kind": "technique",
+   "name": "支撐狩獵",
+   "side": "long",
+   "price": 26580,
+   "refStop": 26540,
+   "refStopNote": "線下 20 點",
+   "text": "台指 5 分｜回測 Sara 重點線 26,560 不破",
+   "lesson": {
+    "course": "daytrade",
+    "unit": "3-1",
+    "label": "當沖篇 3-1"
+   }
+  },
+  {
+   "id": "s5",
+   "time": "13:00",
+   "symbol": "2330",
+   "period": 5,
+   "kind": "technique",
+   "name": "出量攻擊",
+   "side": "short",
+   "price": 1455,
+   "refStop": 1465,
+   "refStopNote": "出量 K 高點",
+   "text": "台積電期 5 分｜量能放大 2.3 倍並跌破",
+   "lesson": {
+    "course": "daytrade",
+    "unit": "3-6",
+    "label": "當沖篇 3-6"
+   }
+  }
+ ]
+}

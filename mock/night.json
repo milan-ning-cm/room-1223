@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-11",
+ "quote": {
+  "symbol": "TX",
+  "name": "台指期 夜盤",
+  "asOf": "21:40",
+  "last": 26655,
+  "prevClose": 26618
+ },
+ "filter": {
+  "lights": [
+   {
+    "period": "5 分",
+    "bias": "long"
+   },
+   {
+    "period": "15 分",
+    "bias": "long"
+   },
+   {
+    "period": "60 分",
+    "bias": "long"
+   }
+  ]
+ },
+ "linked": {
+  "asOf": "21:40",
+  "items": [
+   {
+    "name": "那指期",
+    "change": 0.6
+   },
+   {
+    "name": "日經期",
+    "change": 0.2
+   },
+   {
+    "name": "台積電 ADR 盤前",
+    "change": 0.9
+   }
+  ]
+ },
+ "patterns": [
+  {
+   "time": "21:32",
+   "name": "有底撐",
+   "period": 15,
+   "refStop": 26600,
+   "text": "台指 15 分｜打穿布林後三根不破"
+  }
+ ],
+ "overnight": {
+  "asOf": "13:45",
+  "rule": "依當沖篇隔日沖條件篩選",
+  "items": [
+   {
+    "code": "2454",
+    "name": "聯發科期",
+    "reason": "尾盤帶量站上 5MA"
+   },
+   {
+    "code": "2382",
+    "name": "廣達期",
+    "reason": "收在當日高點附近"
+   },
+   {
+    "code": "3231",
+    "name": "緯創期",
+    "reason": "量增 1.8 倍收紅"
+   }
+  ]
+ }
+}

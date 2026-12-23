@@ -1,0 +1,26 @@
+{
+ "launch": "2027-05",
+ "phases": {
+  "premarketMap": "2027-05",
+  "saraLine": "2027-05",
+  "global": "2027-05",
+  "calendar": "2027-08",
+  "stockFutures": "2027-08",
+  "kline": "2027-05",
+  "drawing": "2027-05",
+  "patterns": "2027-05",
+  "refStop": "2027-05",
+  "lessonLink": "2027-05",
+  "techniques": "2027-08",
+  "depth": "2027-10",
+  "risk": "2027-05",
+  "dailyLoss": "2027-05",
+  "hedge": "2027-10",
+  "checklist": "2027-05",
+  "journalAuto": "2027-08",
+  "score": "2027-08",
+  "coachUpload": "2027-08",
+  "nightPatterns": "2027-10",
+  "overnight": "2027-10"
+ }
+}

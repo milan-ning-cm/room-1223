@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-11",
+ "trades": [
+  {
+   "id": "t1",
+   "time": "10:59",
+   "product": "MXF",
+   "side": "long",
+   "lots": 2,
+   "entry": 26600,
+   "exit": 26690,
+   "stop": 26470
+  },
+  {
+   "id": "t2",
+   "time": "11:31",
+   "product": "MXF",
+   "side": "long",
+   "lots": 1,
+   "entry": 26575,
+   "exit": 26612,
+   "stop": 26540
+  },
+  {
+   "id": "t3",
+   "time": "12:40",
+   "product": "MXF",
+   "side": "long",
+   "lots": 2,
+   "entry": 26642,
+   "exit": 26598,
+   "stop": 26590
+  },
+  {
+   "id": "t4",
+   "time": "13:05",
+   "product": "CDF",
+   "side": "short",
+   "lots": 1,
+   "entry": 1455,
+   "exit": 1450,
+   "stop": 1465
+  }
+ ]
+}

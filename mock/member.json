@@ -1,0 +1,76 @@
+{
+ "memberName": "王小明",
+ "rank": {
+  "name": "撐竿跳",
+  "stamps": 4,
+  "next": {
+   "name": "金包銀",
+   "stamps": 6,
+   "perk": "作戰室免費 6 個月、資本家篇優先報名"
+  }
+ },
+ "tracks": [
+  {
+   "name": "股票篇",
+   "done": 3,
+   "total": 3,
+   "note": "初階班、劃線班、進階班"
+  },
+  {
+   "name": "期貨篇",
+   "done": 1,
+   "total": 3,
+   "note": "期貨班已蓋章;當沖班 5/22、期貨畫線班 6/26 開課"
+  },
+  {
+   "name": "資本家篇",
+   "done": 0,
+   "total": 3,
+   "note": "CB 班、ETF 班、美股班"
+  }
+ ],
+ "ownedCourses": [
+  "futures"
+ ],
+ "checkinDays": 12,
+ "checkedInToday": false,
+ "coaching": {
+  "attended": 3,
+  "total": 4,
+  "nextSession": "12/17 陪跑直播"
+ },
+ "toolExpiry": "2027-03-10",
+ "settings": {
+  "capital": 500000,
+  "riskLimitPct": 2,
+  "dailyLossLimit": 15000
+ },
+ "review": {
+  "checked": [
+   "c1",
+   "c2",
+   "c3",
+   "c5",
+   "c6"
+  ],
+  "biggestMistake": ""
+ },
+ "week": [
+  {
+   "day": "一",
+   "score": 78
+  },
+  {
+   "day": "二",
+   "score": 85
+  },
+  {
+   "day": "三",
+   "score": 72
+  },
+  {
+   "day": "四",
+   "score": 90
+  }
+ ]
+}

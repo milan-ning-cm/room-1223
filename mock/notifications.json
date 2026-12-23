@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "n1",
+   "time": "08:18",
+   "type": "sara",
+   "title": "Sara 重點線已更新",
+   "body": "26,560 站上才看多,跌破先觀望。"
+  },
+  {
+   "id": "n2",
+   "time": "10:55",
+   "type": "pattern",
+   "title": "撐竿跳｜台指 5 分",
+   "body": "突破 26,560,參考停損 26,470。點開看期貨篇 6-3。",
+   "signalId": "s3"
+  },
+  {
+   "id": "n3",
+   "time": "09:37",
+   "type": "myline",
+   "title": "到價提醒｜台指",
+   "body": "碰到你畫的線 26,420。"
+  },
+  {
+   "id": "n4",
+   "time": "13:50",
+   "type": "checkin",
+   "title": "今天還沒打卡",
+   "body": "完成檢核表,連續打卡就是第 13 天。"
+  }
+ ],
+ "settings": [
+  {
+   "id": "sara",
+   "name": "Sara 重點線更新",
+   "when": "08:20 前",
+   "cap": "每天 1 則",
+   "optional": true
+  },
+  {
+   "id": "pattern",
+   "name": "五大型態、六大技法",
+   "when": "盤中、夜盤",
+   "cap": "每天最多 6 則,可只收自選商品與週期",
+   "optional": true
+  },
+  {
+   "id": "myline",
+   "name": "自己畫的線到價",
+   "when": "即時",
+   "cap": "不限",
+   "optional": true
+  },
+  {
+   "id": "loss",
+   "name": "單日虧損 80%、100%",
+   "when": "即時",
+   "cap": "各 1 則",
+   "optional": false
+  },
+  {
+   "id": "checkin",
+   "name": "打卡提醒",
+   "when": "13:50",
+   "cap": "每天 1 則",
+   "optional": true
+  },
+  {
+   "id": "expiry",
+   "name": "工具到期與續約",
+   "when": "到期前 14 天、3 天",
+   "cap": "2 則",
+   "optional": false
+  }
+ ]
+}

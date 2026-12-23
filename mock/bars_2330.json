@@ -1,0 +1,2410 @@
+{
+ "symbol": "2330",
+ "name": "台積電期 近月",
+ "contract": "202612",
+ "date": "2026-12-11",
+ "prevClose": 1445,
+ "period": 1,
+ "bars": [
+  {
+   "timestamp": 1796949900000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 184
+  },
+  {
+   "timestamp": 1796949960000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 135
+  },
+  {
+   "timestamp": 1796950020000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 169
+  },
+  {
+   "timestamp": 1796950080000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 155
+  },
+  {
+   "timestamp": 1796950140000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 161
+  },
+  {
+   "timestamp": 1796950200000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 178
+  },
+  {
+   "timestamp": 1796950260000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1440,
+   "close": 1445,
+   "volume": 190
+  },
+  {
+   "timestamp": 1796950320000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 150
+  },
+  {
+   "timestamp": 1796950380000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1440,
+   "close": 1440,
+   "volume": 137
+  },
+  {
+   "timestamp": 1796950440000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 151
+  },
+  {
+   "timestamp": 1796950500000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 114
+  },
+  {
+   "timestamp": 1796950560000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 158
+  },
+  {
+   "timestamp": 1796950620000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 159
+  },
+  {
+   "timestamp": 1796950680000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 125
+  },
+  {
+   "timestamp": 1796950740000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 183
+  },
+  {
+   "timestamp": 1796950800000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 81
+  },
+  {
+   "timestamp": 1796950860000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796950920000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1440,
+   "close": 1440,
+   "volume": 84
+  },
+  {
+   "timestamp": 1796950980000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1440,
+   "close": 1440,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796951040000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 71
+  },
+  {
+   "timestamp": 1796951100000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796951160000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 109
+  },
+  {
+   "timestamp": 1796951220000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 94
+  },
+  {
+   "timestamp": 1796951280000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 98
+  },
+  {
+   "timestamp": 1796951340000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1440,
+   "close": 1440,
+   "volume": 80
+  },
+  {
+   "timestamp": 1796951400000,
+   "open": 1440,
+   "high": 1450,
+   "low": 1440,
+   "close": 1445,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796951460000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1440,
+   "close": 1440,
+   "volume": 85
+  },
+  {
+   "timestamp": 1796951520000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 107
+  },
+  {
+   "timestamp": 1796951580000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1440,
+   "close": 1440,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796951640000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 88
+  },
+  {
+   "timestamp": 1796951700000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796951760000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1435,
+   "close": 1445,
+   "volume": 90
+  },
+  {
+   "timestamp": 1796951820000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 115
+  },
+  {
+   "timestamp": 1796951880000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 110
+  },
+  {
+   "timestamp": 1796951940000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796952000000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 94
+  },
+  {
+   "timestamp": 1796952060000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1435,
+   "close": 1440,
+   "volume": 108
+  },
+  {
+   "timestamp": 1796952120000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1435,
+   "close": 1440,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796952180000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1435,
+   "close": 1445,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796952240000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 77
+  },
+  {
+   "timestamp": 1796952300000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796952360000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 75
+  },
+  {
+   "timestamp": 1796952420000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1440,
+   "close": 1440,
+   "volume": 80
+  },
+  {
+   "timestamp": 1796952480000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 85
+  },
+  {
+   "timestamp": 1796952540000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796952600000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 102
+  },
+  {
+   "timestamp": 1796952660000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1435,
+   "close": 1435,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796952720000,
+   "open": 1435,
+   "high": 1440,
+   "low": 1435,
+   "close": 1435,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796952780000,
+   "open": 1435,
+   "high": 1445,
+   "low": 1435,
+   "close": 1445,
+   "volume": 79
+  },
+  {
+   "timestamp": 1796952840000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 94
+  },
+  {
+   "timestamp": 1796952900000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796952960000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 92
+  },
+  {
+   "timestamp": 1796953020000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 89
+  },
+  {
+   "timestamp": 1796953080000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1435,
+   "close": 1440,
+   "volume": 79
+  },
+  {
+   "timestamp": 1796953140000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1435,
+   "close": 1440,
+   "volume": 109
+  },
+  {
+   "timestamp": 1796953200000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1435,
+   "close": 1440,
+   "volume": 114
+  },
+  {
+   "timestamp": 1796953260000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1435,
+   "close": 1445,
+   "volume": 106
+  },
+  {
+   "timestamp": 1796953320000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796953380000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 96
+  },
+  {
+   "timestamp": 1796953440000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1435,
+   "close": 1440,
+   "volume": 116
+  },
+  {
+   "timestamp": 1796953500000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 116
+  },
+  {
+   "timestamp": 1796953560000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796953620000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 91
+  },
+  {
+   "timestamp": 1796953680000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1440,
+   "close": 1440,
+   "volume": 98
+  },
+  {
+   "timestamp": 1796953740000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 94
+  },
+  {
+   "timestamp": 1796953800000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 88
+  },
+  {
+   "timestamp": 1796953860000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 79
+  },
+  {
+   "timestamp": 1796953920000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796953980000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 87
+  },
+  {
+   "timestamp": 1796954040000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 110
+  },
+  {
+   "timestamp": 1796954100000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1435,
+   "close": 1440,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796954160000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796954220000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 84
+  },
+  {
+   "timestamp": 1796954280000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 109
+  },
+  {
+   "timestamp": 1796954340000,
+   "open": 1440,
+   "high": 1440,
+   "low": 1440,
+   "close": 1440,
+   "volume": 86
+  },
+  {
+   "timestamp": 1796954400000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796954460000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 82
+  },
+  {
+   "timestamp": 1796954520000,
+   "open": 1440,
+   "high": 1450,
+   "low": 1440,
+   "close": 1445,
+   "volume": 98
+  },
+  {
+   "timestamp": 1796954580000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 104
+  },
+  {
+   "timestamp": 1796954640000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 75
+  },
+  {
+   "timestamp": 1796954700000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 104
+  },
+  {
+   "timestamp": 1796954760000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796954820000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 95
+  },
+  {
+   "timestamp": 1796954880000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 92
+  },
+  {
+   "timestamp": 1796954940000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796955000000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 102
+  },
+  {
+   "timestamp": 1796955060000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 96
+  },
+  {
+   "timestamp": 1796955120000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 99
+  },
+  {
+   "timestamp": 1796955180000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796955240000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 78
+  },
+  {
+   "timestamp": 1796955300000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796955360000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 73
+  },
+  {
+   "timestamp": 1796955420000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796955480000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 79
+  },
+  {
+   "timestamp": 1796955540000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 108
+  },
+  {
+   "timestamp": 1796955600000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 98
+  },
+  {
+   "timestamp": 1796955660000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 98
+  },
+  {
+   "timestamp": 1796955720000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 72
+  },
+  {
+   "timestamp": 1796955780000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796955840000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 72
+  },
+  {
+   "timestamp": 1796955900000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1440,
+   "close": 1440,
+   "volume": 109
+  },
+  {
+   "timestamp": 1796955960000,
+   "open": 1440,
+   "high": 1450,
+   "low": 1440,
+   "close": 1445,
+   "volume": 81
+  },
+  {
+   "timestamp": 1796956020000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796956080000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 85
+  },
+  {
+   "timestamp": 1796956140000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 98
+  },
+  {
+   "timestamp": 1796956200000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 87
+  },
+  {
+   "timestamp": 1796956260000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 103
+  },
+  {
+   "timestamp": 1796956320000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1440,
+   "close": 1440,
+   "volume": 81
+  },
+  {
+   "timestamp": 1796956380000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 88
+  },
+  {
+   "timestamp": 1796956440000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1445,
+   "close": 1445,
+   "volume": 75
+  },
+  {
+   "timestamp": 1796956500000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 73
+  },
+  {
+   "timestamp": 1796956560000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796956620000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1440,
+   "close": 1445,
+   "volume": 118
+  },
+  {
+   "timestamp": 1796956680000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1440,
+   "close": 1445,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796956740000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 77
+  },
+  {
+   "timestamp": 1796956800000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 76
+  },
+  {
+   "timestamp": 1796956860000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 80
+  },
+  {
+   "timestamp": 1796956920000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796956980000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 108
+  },
+  {
+   "timestamp": 1796957040000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1440,
+   "close": 1445,
+   "volume": 79
+  },
+  {
+   "timestamp": 1796957100000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1440,
+   "volume": 85
+  },
+  {
+   "timestamp": 1796957160000,
+   "open": 1440,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 106
+  },
+  {
+   "timestamp": 1796957220000,
+   "open": 1445,
+   "high": 1445,
+   "low": 1440,
+   "close": 1445,
+   "volume": 107
+  },
+  {
+   "timestamp": 1796957280000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 118
+  },
+  {
+   "timestamp": 1796957340000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 86
+  },
+  {
+   "timestamp": 1796957400000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 216
+  },
+  {
+   "timestamp": 1796957460000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 238
+  },
+  {
+   "timestamp": 1796957520000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 205
+  },
+  {
+   "timestamp": 1796957580000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 186
+  },
+  {
+   "timestamp": 1796957640000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 233
+  },
+  {
+   "timestamp": 1796957700000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 79
+  },
+  {
+   "timestamp": 1796957760000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1450,
+   "close": 1450,
+   "volume": 113
+  },
+  {
+   "timestamp": 1796957820000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796957880000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 80
+  },
+  {
+   "timestamp": 1796957940000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 85
+  },
+  {
+   "timestamp": 1796958000000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 108
+  },
+  {
+   "timestamp": 1796958060000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1450,
+   "close": 1450,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796958120000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796958180000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 88
+  },
+  {
+   "timestamp": 1796958240000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796958300000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 113
+  },
+  {
+   "timestamp": 1796958360000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 84
+  },
+  {
+   "timestamp": 1796958420000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 76
+  },
+  {
+   "timestamp": 1796958480000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796958540000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 72
+  },
+  {
+   "timestamp": 1796958600000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 106
+  },
+  {
+   "timestamp": 1796958660000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796958720000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 109
+  },
+  {
+   "timestamp": 1796958780000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 104
+  },
+  {
+   "timestamp": 1796958840000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 92
+  },
+  {
+   "timestamp": 1796958900000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796958960000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 110
+  },
+  {
+   "timestamp": 1796959020000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 102
+  },
+  {
+   "timestamp": 1796959080000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 92
+  },
+  {
+   "timestamp": 1796959140000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 95
+  },
+  {
+   "timestamp": 1796959200000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796959260000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796959320000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 107
+  },
+  {
+   "timestamp": 1796959380000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796959440000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 104
+  },
+  {
+   "timestamp": 1796959500000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 77
+  },
+  {
+   "timestamp": 1796959560000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1455,
+   "volume": 106
+  },
+  {
+   "timestamp": 1796959620000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 71
+  },
+  {
+   "timestamp": 1796959680000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 118
+  },
+  {
+   "timestamp": 1796959740000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 87
+  },
+  {
+   "timestamp": 1796959800000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796959860000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 106
+  },
+  {
+   "timestamp": 1796959920000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 89
+  },
+  {
+   "timestamp": 1796959980000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 104
+  },
+  {
+   "timestamp": 1796960040000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 73
+  },
+  {
+   "timestamp": 1796960100000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 107
+  },
+  {
+   "timestamp": 1796960160000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 94
+  },
+  {
+   "timestamp": 1796960220000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796960280000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 113
+  },
+  {
+   "timestamp": 1796960340000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796960400000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1465,
+   "volume": 88
+  },
+  {
+   "timestamp": 1796960460000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 115
+  },
+  {
+   "timestamp": 1796960520000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 118
+  },
+  {
+   "timestamp": 1796960580000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 92
+  },
+  {
+   "timestamp": 1796960640000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 88
+  },
+  {
+   "timestamp": 1796960700000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 115
+  },
+  {
+   "timestamp": 1796960760000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796960820000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 100
+  },
+  {
+   "timestamp": 1796960880000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 96
+  },
+  {
+   "timestamp": 1796960940000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 113
+  },
+  {
+   "timestamp": 1796961000000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 103
+  },
+  {
+   "timestamp": 1796961060000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1465,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796961120000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1455,
+   "close": 1455,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796961180000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 114
+  },
+  {
+   "timestamp": 1796961240000,
+   "open": 1455,
+   "high": 1465,
+   "low": 1455,
+   "close": 1465,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796961300000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796961360000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796961420000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 89
+  },
+  {
+   "timestamp": 1796961480000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796961540000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796961600000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796961660000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1465,
+   "volume": 100
+  },
+  {
+   "timestamp": 1796961720000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796961780000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 116
+  },
+  {
+   "timestamp": 1796961840000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 109
+  },
+  {
+   "timestamp": 1796961900000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796961960000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796962020000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 95
+  },
+  {
+   "timestamp": 1796962080000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796962140000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 81
+  },
+  {
+   "timestamp": 1796962200000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796962260000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796962320000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 110
+  },
+  {
+   "timestamp": 1796962380000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 102
+  },
+  {
+   "timestamp": 1796962440000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796962500000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796962560000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 91
+  },
+  {
+   "timestamp": 1796962620000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796962680000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796962740000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1455,
+   "close": 1455,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796962800000,
+   "open": 1455,
+   "high": 1465,
+   "low": 1455,
+   "close": 1465,
+   "volume": 77
+  },
+  {
+   "timestamp": 1796962860000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1465,
+   "close": 1465,
+   "volume": 106
+  },
+  {
+   "timestamp": 1796962920000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 72
+  },
+  {
+   "timestamp": 1796962980000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 117
+  },
+  {
+   "timestamp": 1796963040000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 80
+  },
+  {
+   "timestamp": 1796963100000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 95
+  },
+  {
+   "timestamp": 1796963160000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796963220000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 107
+  },
+  {
+   "timestamp": 1796963280000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796963340000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 81
+  },
+  {
+   "timestamp": 1796963400000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 73
+  },
+  {
+   "timestamp": 1796963460000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 73
+  },
+  {
+   "timestamp": 1796963520000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 99
+  },
+  {
+   "timestamp": 1796963580000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 75
+  },
+  {
+   "timestamp": 1796963640000,
+   "open": 1455,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796963700000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 77
+  },
+  {
+   "timestamp": 1796963760000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1465,
+   "volume": 71
+  },
+  {
+   "timestamp": 1796963820000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796963880000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1455,
+   "volume": 90
+  },
+  {
+   "timestamp": 1796963940000,
+   "open": 1455,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 103
+  },
+  {
+   "timestamp": 1796964000000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 102
+  },
+  {
+   "timestamp": 1796964060000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1455,
+   "volume": 88
+  },
+  {
+   "timestamp": 1796964120000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 118
+  },
+  {
+   "timestamp": 1796964180000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796964240000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1465,
+   "volume": 92
+  },
+  {
+   "timestamp": 1796964300000,
+   "open": 1465,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796964360000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 72
+  },
+  {
+   "timestamp": 1796964420000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 76
+  },
+  {
+   "timestamp": 1796964480000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796964540000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 92
+  },
+  {
+   "timestamp": 1796964600000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796964660000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 71
+  },
+  {
+   "timestamp": 1796964720000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 81
+  },
+  {
+   "timestamp": 1796964780000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 93
+  },
+  {
+   "timestamp": 1796964840000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 96
+  },
+  {
+   "timestamp": 1796964900000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 101
+  },
+  {
+   "timestamp": 1796964960000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 97
+  },
+  {
+   "timestamp": 1796965020000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 91
+  },
+  {
+   "timestamp": 1796965080000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 90
+  },
+  {
+   "timestamp": 1796965140000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1460,
+   "close": 1460,
+   "volume": 114
+  },
+  {
+   "timestamp": 1796965200000,
+   "open": 1460,
+   "high": 1465,
+   "low": 1460,
+   "close": 1460,
+   "volume": 261
+  },
+  {
+   "timestamp": 1796965260000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1460,
+   "volume": 265
+  },
+  {
+   "timestamp": 1796965320000,
+   "open": 1460,
+   "high": 1460,
+   "low": 1455,
+   "close": 1455,
+   "volume": 238
+  },
+  {
+   "timestamp": 1796965380000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1450,
+   "close": 1450,
+   "volume": 239
+  },
+  {
+   "timestamp": 1796965440000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 208
+  },
+  {
+   "timestamp": 1796965500000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 116
+  },
+  {
+   "timestamp": 1796965560000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 105
+  },
+  {
+   "timestamp": 1796965620000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 116
+  },
+  {
+   "timestamp": 1796965680000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 95
+  },
+  {
+   "timestamp": 1796965740000,
+   "open": 1455,
+   "high": 1460,
+   "low": 1450,
+   "close": 1450,
+   "volume": 80
+  },
+  {
+   "timestamp": 1796965800000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 109
+  },
+  {
+   "timestamp": 1796965860000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 115
+  },
+  {
+   "timestamp": 1796965920000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1455,
+   "close": 1455,
+   "volume": 100
+  },
+  {
+   "timestamp": 1796965980000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1445,
+   "close": 1450,
+   "volume": 103
+  },
+  {
+   "timestamp": 1796966040000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796966100000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 86
+  },
+  {
+   "timestamp": 1796966160000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 103
+  },
+  {
+   "timestamp": 1796966220000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1445,
+   "close": 1455,
+   "volume": 73
+  },
+  {
+   "timestamp": 1796966280000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1445,
+   "close": 1450,
+   "volume": 83
+  },
+  {
+   "timestamp": 1796966340000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 80
+  },
+  {
+   "timestamp": 1796966400000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 96
+  },
+  {
+   "timestamp": 1796966460000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796966520000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1445,
+   "close": 1450,
+   "volume": 116
+  },
+  {
+   "timestamp": 1796966580000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 75
+  },
+  {
+   "timestamp": 1796966640000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 90
+  },
+  {
+   "timestamp": 1796966700000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 86
+  },
+  {
+   "timestamp": 1796966760000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1445,
+   "close": 1450,
+   "volume": 74
+  },
+  {
+   "timestamp": 1796966820000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 111
+  },
+  {
+   "timestamp": 1796966880000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 77
+  },
+  {
+   "timestamp": 1796966940000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 112
+  },
+  {
+   "timestamp": 1796967000000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 160
+  },
+  {
+   "timestamp": 1796967060000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 184
+  },
+  {
+   "timestamp": 1796967120000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 140
+  },
+  {
+   "timestamp": 1796967180000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 169
+  },
+  {
+   "timestamp": 1796967240000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1445,
+   "close": 1450,
+   "volume": 115
+  },
+  {
+   "timestamp": 1796967300000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1455,
+   "volume": 127
+  },
+  {
+   "timestamp": 1796967360000,
+   "open": 1455,
+   "high": 1455,
+   "low": 1445,
+   "close": 1445,
+   "volume": 153
+  },
+  {
+   "timestamp": 1796967420000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 133
+  },
+  {
+   "timestamp": 1796967480000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 152
+  },
+  {
+   "timestamp": 1796967540000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1450,
+   "close": 1450,
+   "volume": 189
+  },
+  {
+   "timestamp": 1796967600000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 118
+  },
+  {
+   "timestamp": 1796967660000,
+   "open": 1450,
+   "high": 1455,
+   "low": 1450,
+   "close": 1450,
+   "volume": 169
+  },
+  {
+   "timestamp": 1796967720000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 147
+  },
+  {
+   "timestamp": 1796967780000,
+   "open": 1450,
+   "high": 1450,
+   "low": 1445,
+   "close": 1445,
+   "volume": 168
+  },
+  {
+   "timestamp": 1796967840000,
+   "open": 1445,
+   "high": 1450,
+   "low": 1445,
+   "close": 1450,
+   "volume": 188
+  }
+ ]
+}

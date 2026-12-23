@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-11",
+ "quote": {
+  "symbol": "TX",
+  "name": "台指期 近月",
+  "contract": "202612",
+  "session": "night",
+  "asOf": "05:00",
+  "last": 26512,
+  "prevClose": 26426
+ },
+ "filter": {
+  "asOf": "05:00",
+  "lights": [
+   {
+    "period": "5 分",
+    "bias": "long"
+   },
+   {
+    "period": "15 分",
+    "bias": "long"
+   },
+   {
+    "period": "60 分",
+    "bias": "short"
+   },
+   {
+    "period": "日",
+    "bias": "long"
+   }
+  ]
+ },
+ "keyLevels": [
+  {
+   "id": "r2",
+   "kind": "resist",
+   "rank": 2,
+   "label": "前高",
+   "price": 26780,
+   "source": "auto"
+  },
+  {
+   "id": "r1",
+   "kind": "resist",
+   "rank": 1,
+   "label": "型態頸線",
+   "price": 26620,
+   "source": "auto"
+  },
+  {
+   "id": "sara",
+   "kind": "sara",
+   "label": "Sara 重點線",
+   "price": 26560,
+   "note": "站上才看多,跌破先觀望",
+   "source": "sara",
+   "publishedAt": "08:18"
+  },
+  {
+   "id": "s1",
+   "kind": "support",
+   "rank": 1,
+   "label": "月線",
+   "price": 26420,
+   "source": "auto"
+  },
+  {
+   "id": "s2",
+   "kind": "support",
+   "rank": 2,
+   "label": "前低",
+   "price": 26300,
+   "source": "auto"
+  }
+ ],
+ "global": {
+  "asOf": "06:00",
+  "items": [
+   {
+    "name": "那指期",
+    "change": 0.8
+   },
+   {
+    "name": "費半",
+    "change": 1.2
+   },
+   {
+    "name": "台積電 ADR",
+    "change": 1.5
+   },
+   {
+    "name": "NVIDIA",
+    "change": 2.1
+   },
+   {
+    "name": "日經期",
+    "change": -0.3
+   },
+   {
+    "name": "韓股",
+    "change": 0.4
+   },
+   {
+    "name": "美元指數",
+    "value": 104.2
+   },
+   {
+    "name": "比特幣",
+    "change": 0.6
+   }
+  ]
+ },
+ "calendar": {
+  "holidays": [],
+  "events": [
+   {
+    "time": "08:45",
+    "title": "台指日盤開盤"
+   },
+   {
+    "time": "13:30",
+    "title": "現貨收盤"
+   },
+   {
+    "time": "13:45",
+    "title": "台指日盤收盤"
+   },
+   {
+    "time": "20:30",
+    "title": "美國 CPI 公布",
+    "tag": "高波動"
+   }
+  ]
+ },
+ "stockFutures": {
+  "asOf": "前一日收盤",
+  "items": [
+   {
+    "code": "2330",
+    "name": "台積電期",
+    "price": 1450,
+    "basis": 5,
+    "volRatio": 2.1
+   },
+   {
+    "code": "2454",
+    "name": "聯發科期",
+    "price": 1690,
+    "basis": -5,
+    "volRatio": 1.6
+   },
+   {
+    "code": "2317",
+    "name": "鴻海期",
+    "price": 218.5,
+    "basis": 0.5,
+    "volRatio": 1.4
+   },
+   {
+    "code": "2382",
+    "name": "廣達期",
+    "price": 312,
+    "basis": 1,
+    "volRatio": 1.3
+   }
+  ]
+ }
+}

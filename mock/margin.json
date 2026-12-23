@@ -1,0 +1,42 @@
+{
+ "asOf": "2026-12-10",
+ "source": "期交所公告(示意數字)",
+ "products": [
+  {
+   "id": "TXF",
+   "name": "大台",
+   "underlying": "TX",
+   "pointValue": 200,
+   "initialMargin": 324000,
+   "maintenanceMargin": 248000,
+   "tick": 1
+  },
+  {
+   "id": "MXF",
+   "name": "小台",
+   "underlying": "TX",
+   "pointValue": 50,
+   "initialMargin": 81000,
+   "maintenanceMargin": 62000,
+   "tick": 1
+  },
+  {
+   "id": "TMF",
+   "name": "微台",
+   "underlying": "TX",
+   "pointValue": 10,
+   "initialMargin": 16200,
+   "maintenanceMargin": 12400,
+   "tick": 1
+  },
+  {
+   "id": "CDF",
+   "name": "台積電期",
+   "underlying": "2330",
+   "pointValue": 2000,
+   "initialMargin": 392000,
+   "maintenanceMargin": 301000,
+   "tick": 5
+  }
+ ]
+}
